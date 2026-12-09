@@ -1,0 +1,33 @@
+{
+  "capturedAt": "2026-12-09T07:52:03.139Z",
+  "endpoint": "https://plucklive.com/api/mcp",
+  "protocolVersion": "2025-03-26",
+  "serverInfo": {
+    "name": "pluck-mcp",
+    "version": "1.2.0"
+  },
+  "toolCount": 16,
+  "input": {
+    "url": "https://agentic-video-demo-store.myshopify.com/products/the-collection-snowboard-hydrogen",
+    "hook": "Why does this snowboard have an H₂ graphic? Let’s look at the Hydrogen board up close."
+  },
+  "product": {
+    "sourceUrl": "https://agentic-video-demo-store.myshopify.com/products/the-collection-snowboard-hydrogen",
+    "title": "The Collection Snowboard: Hydrogen",
+    "priceUsd": 600,
+    "currency": "USD",
+    "variantCount": 1
+  },
+  "scoring": {
+    "score": 1.33,
+    "verdict": "average",
+    "probabilities": {
+      "0": 0.1713353203045412,
+      "1": 0.41514686095684894,
+      "2": 0.328963647369139,
+      "3": 0.08455417136947066
+    },
+    "engine": "gemini-decision-1",
+    "latencyMs": 197
+  }
+}
